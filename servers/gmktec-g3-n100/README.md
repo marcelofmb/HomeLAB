@@ -36,7 +36,7 @@ CasaOS is used on this machine because its graphical interface makes everyday se
 | Minecraft server | Host a Minecraft world         | Online |
 | Pi-hole          | Network-wide DNS filtering     | Online |
 | Twingate         | Secure remote access           | Online |
-| Immich           | photo and video management     | Online |
+| Immich           | Photo and video management     | Online |
 
 ---
 
@@ -53,7 +53,7 @@ CasaOS is used on this machine because its graphical interface makes everyday se
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2e64fc13-a20f-4c8b-a640-f45b07239cd1" width="100%" alt="GMKtec N100 service overview">
   <br>
-  <strong>Homelab – Immich/strong>
+  <strong>Homelab – Immich</strong>
     
 </p>
 

@@ -28,5 +28,3 @@ the main services machine.
 -   Practise Linux and cybersecurity tools.
 -   Build isolated environments for security exercises.
 -   Experiment without putting the main homelab services at risk.
-
-## Documentation

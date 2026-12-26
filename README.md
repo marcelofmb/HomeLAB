@@ -25,55 +25,40 @@ server administration.
 
 ## Hardware
 
-  -----------------------------------------------------------------------
-  Device                              Purpose
-  ----------------------------------- -----------------------------------
-  GMKtec Mini PC (Intel N100)         Main services and always-on
-                                      workloads
+| Device | Purpose | Docs |
+| --- | --- | --- |
+| GMKtec G3 Mini PC (Intel N100) | Always-on lightweight services (CasaOS) | [servers/gmktec-g3-n100](servers/gmktec-g3-n100/README.md) |
+| Lenovo ThinkCentre M700 #1 | Proxmox VE virtualization & isolated lab VMs | [servers/thinkcentre-01-proxmox](servers/thinkcentre-01-proxmox/README.md) |
+| Lenovo ThinkCentre M700 #2 | Ubuntu Server, Docker & security monitoring | [servers/thinkcentre-02-ubuntu](servers/thinkcentre-02-ubuntu/README.md) |
+| NETGEAR GS308E | 8-port Gigabit managed switch | [hardware/network-topology.md](hardware/network-topology.md) |
 
-  Lenovo ThinkCentre M700 #1          Proxmox and virtual machines,
-                                      including Kali Linux
-
-  Lenovo ThinkCentre M700 #2          Ubuntu Server and Docker-based
-                                      services
-
-  NETGEAR GS308E                      Managed network switch
-  -----------------------------------------------------------------------
-
-The setup is evolving, so hardware roles and services may change over
-time.
+Full specs and idle power measurement (`~23 W` combined) are documented in [hardware/equipment.md](hardware/equipment.md). The setup evolves over time, so hardware roles and services may shift.
 
 ## Software & Services
 
--   **Proxmox** --- virtualisation and lab environments
--   **Ubuntu Server / Debian** --- Linux server administration
--   **Docker** --- running self-hosted applications
--   **Pi-hole** --- network-wide DNS filtering
--   **Tailscale** --- secure remote access
--   **Minecraft server** --- self-hosted game server
--   **Suricata** --- network threat detection
--   **Grafana + Loki** --- monitoring and log visualisation
--   **OWASP Juice Shop** --- web application security practice
+- **Proxmox VE** — virtualization and isolated lab environments
+- **Ubuntu Server / Debian** — Linux server administration
+- **Docker** — self-hosted containers and monitoring stack
+- **Pi-hole** — network-wide DNS filtering
+- **Twingate / Tailscale** — zero-trust remote access (Twingate active on N100; Tailscale used for per-service/node sharing experiments)
+- **Minecraft server (Crafty)** — self-hosted game server
+- **Suricata** — network intrusion detection
+- **Grafana + Loki + Promtail** — metrics, log aggregation, and visualization
+- **OWASP Juice Shop** — intentionally vulnerable web app for practice
 
 Not every service runs on the same machine, and some are experimental.
 
 ## What I'm Learning
 
-This homelab is a practical learning environment. I use it to practise
-system administration, networking, monitoring, virtualisation, container
-management, and defensive security. I also use isolated virtual machines
-and intentionally vulnerable applications to explore security concepts
-safely.
+This homelab is a practical learning environment for system administration, networking, monitoring, virtualization, container management, and defensive security. Isolated VMs and intentionally vulnerable apps let me explore security concepts safely without touching always-on services.
 
-## Documentation
+## Documentation Index
 
-I'll add notes and guides as the lab develops, including:
+- [Hardware Specifications & Power](hardware/equipment.md)
+- [Network Topology & Telemetry Flow](hardware/network-topology.md)
+- [GMKtec G3 N100 (CasaOS)](servers/gmktec-g3-n100/README.md)
+- [ThinkCentre M700 #1 (Proxmox VE)](servers/thinkcentre-01-proxmox/README.md)
+- [ThinkCentre M700 #2 (Ubuntu Server & Docker)](servers/thinkcentre-02-ubuntu/README.md)
+- [Kali Linux Lab VM](cybersecurity/kali-linux/README.md)
 
--   Setup and configuration steps
--   Network changes
--   Useful commands
--   Issues and troubleshooting
--   Lessons learned
-
-This is an ongoing project. The goal is not to build the biggest
-homelab, but to understand what I build and keep improving it.
+The goal is not to build the biggest homelab, but to understand what I build and keep improving it.
