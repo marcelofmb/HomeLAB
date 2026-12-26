@@ -38,5 +38,3 @@ Service availability and deployment may change as the lab develops.
 -   Collect and analyse logs.
 -   Explore network monitoring and intrusion detection.
 -   Run security exercises in a controlled environment.
-
-## Documentation
